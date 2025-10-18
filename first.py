@@ -1,1 +1,2 @@
-print("fjfj") 
+print("fjfj")
+print("Hello, World!")
